@@ -23,7 +23,13 @@ It has a single 10/100 Ethernet port.
 
 The serial port is a 4 pin header, located between 2 electrolytic capacitors, behind the reset button.
 
-Pinout is: 1. VCC    2. RX    3. TX    4. GND
+Pinout is (top = left):
+1. VCC
+2. RX
+3. TX
+4. GND
+
+Logic level is 3.3V. Speed is 57600 baud, 8 data bits, 1 stop bit, no parity.
 
 Installation instructions
 =========================
